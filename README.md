@@ -38,7 +38,7 @@ Computer Science graduate specializing in AI. I build practical machine learning
 
 ### 🎓 Background
 
-Software engineering foundations from Holberton School — low-level C programming, shell scripting, a simple shell, and a group implementation of `printf` from scratch.
+Software engineering foundations from Holberton School — low-level C programming, shell scripting, a simple shell, and [HBnB Evolution](https://github.com/shahd-v/holbertonschool-hbnb), a simplified AirBnB-like app built in OOP Python.
 
 ---
 
