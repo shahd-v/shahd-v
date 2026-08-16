@@ -10,17 +10,17 @@ Computer Science graduate specializing in AI. I build practical machine learning
 
 ### 🚀 What I'm building
 
-**📄 Document Q&A Chatbot** — RAG-powered PDF analyzer that answers questions over your own documents.
+**📄 [Document Q&A Chatbot](https://github.com/shahd-v/rag-chatbot)** — RAG-powered PDF analyzer that answers questions over your own documents, with page-level source citations.
 
-`LangChain` · `ChromaDB` · `Python`
+`LangChain` · `ChromaDB` · `Groq` · `Streamlit`
 
-**🇸🇦 Arabic Sentiment Analyzer** — Social media sentiment classifier for Arabic text, with interactive dashboards.
+**🇸🇦 [Arabic Sentiment Analyzer](https://github.com/shahd-v/portfolio)** — Sentiment classifier for Arabic social media text, with batch CSV analysis and interactive dashboards.
 
-`AraBERT` · `Streamlit` · `Plotly`
+`AraBERT` · `Transformers` · `Plotly` · `Streamlit`
 
-**📊 AI Resume Analyzer** — GPT-4o powered tool that gives structured feedback on resumes.
+**📊 [AI Resume Analyzer](https://github.com/shahd-v/resume-analyzer)** — Scores a PDF resume out of 10 and returns targeted feedback for a given job title.
 
-`OpenAI API` · `Python`
+`Groq` · `Llama 3.3 70B` · `Streamlit`
 
 ---
 
@@ -38,7 +38,7 @@ Computer Science graduate specializing in AI. I build practical machine learning
 
 ### 🎓 Background
 
-Software engineering foundations from Holberton School — low-level C programming, shell scripting, and a group implementation of `printf` from scratch.
+Software engineering foundations from Holberton School — low-level C programming, shell scripting, a simple shell, and a group implementation of `printf` from scratch.
 
 ---
 
@@ -46,3 +46,4 @@ Software engineering foundations from Holberton School — low-level C programmi
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://shahdfaisal-portfolio.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shahdfaisal00@gmail.com)
+                        
